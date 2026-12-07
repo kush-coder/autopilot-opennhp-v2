@@ -1,6 +1,6 @@
 module github.com/OpenNHP/opennhp/endpoints
 
-go 1.26.0
+go 1.27.0
 
 require (
 	github.com/OpenNHP/opennhp/nhp v0.6.0
@@ -10,10 +10,10 @@ require (
 	github.com/gin-gonic/gin v1.12.0
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/google/uuid v1.6.0
-	github.com/oschwald/geoip2-golang v1.13.0
 	github.com/mark3labs/mcp-go v1.3.0
+	github.com/oschwald/geoip2-golang v1.13.0
 	github.com/pelletier/go-toml/v2 v2.4.3
-	github.com/sigstore/cosign/v2 v2.6.5
+	github.com/sigstore/cosign/v2 v2.6.6
 	github.com/spf13/viper v1.21.0
 	github.com/urfave/cli/v2 v2.27.7
 	golang.org/x/mobile v0.0.0-20190719004257-d2bd2a29d028
